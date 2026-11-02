@@ -336,6 +336,22 @@
         "theology"
       ],
       "size": 414
+    },
+    {
+      "id": "the-flyover-podcast",
+      "type": "podcast-feed",
+      "path": "The-Flyover-Podcast.podcast.zip",
+      "name": "The Flyover Podcast",
+      "description": "A daily news podcast that goes beyond the coasts to bring you the day’s top headlines from a flyover-country perspective, in 15 minutes or less.",
+      "author": "Join The Flyover",
+      "category": "Podcast",
+      "version": "1.0.0",
+      "tags": [
+        "news",
+        "daily",
+        "culture"
+      ],
+      "size": 546
     }
   ]
 }

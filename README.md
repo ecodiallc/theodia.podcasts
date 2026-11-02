@@ -20,6 +20,7 @@
 | `sermon-brainwave` | Sermon Brainwave from Working Preacher |
 | `sermonaudio-daily-sermon` | SermonAudio Daily Sermon |
 | `solid-joys-daily-devotional` | Solid Joys Daily Devotional |
+| `the-flyover-podcast` | The Flyover Podcast |
 | `word-on-fire-show` | The Word on Fire |
 | `world-english-bible-podcast` | World English Bible Podcast |
 
@@ -43,6 +44,7 @@
 - `sermon-brainwave`: Weekly conversations with Luther Seminary faculty on the Revised Common Lectionary readings, from [Working Preacher](https://www.workingpreacher.org/); RSS at [Captivate](https://feeds.captivate.fm/sermon-brainwave-from-working-preacher/).
 - `sermonaudio-daily-sermon`: Daily devotional drawn from the [SermonAudio](https://www.sermonaudio.com/) sermon library; RSS at [sermonaudio.com](https://www.sermonaudio.com/rss_special.asp?type=daily).
 - `solid-joys-daily-devotional`: A short daily devotional to feed your joy in Jesus, written by D. A. Carson, from [Desiring God](https://www.desiringgod.org/solid-joys); RSS at [feed.desiringgod.org](https://feed.desiringgod.org/solid-joys-audio.rss).
+- `the-flyover-podcast`: Daily headlines from a flyover-country perspective, from [Join The Flyover](https://jointheflyover.com/the-flyover-podcast/); RSS at [Megaphone](https://feeds.megaphone.fm/theflyoverpodcast).
 - `word-on-fire-show`: Bishop Robert Barron on the Catholic faith and culture, from [Word on Fire](https://wordonfire.org/); RSS at [Libsyn](https://rss.libsyn.com/shows/71279/destinations/302449.xml).
 - `world-english-bible-podcast`: Public-domain audio of the World English Bible from [Spreaker](https://www.spreaker.com/show/7179091/episodes/feed).
 
